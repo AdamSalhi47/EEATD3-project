@@ -21,7 +21,7 @@ pip install -r requirements.txt
 python produit.py
 ```
 
-## Équipe (TIC / EEA — ECUEF132)
+## Équipe
 - **Rahma Ben Halima** : module `donnees.py` (persistance JSON/CSV)
 - **Saja Sayedi** : module `api.py` (requêtes REST TVMaze & gestion d'erreurs)
 - **Adam Salhi et Mohammed Oussema Zammeli** : module `produit.py` (menu interactif, statistiques & intégration)
