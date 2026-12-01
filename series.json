@@ -1,0 +1,1052 @@
+[
+  {
+    "titre": "Breaking Bad",
+    "genre": "Drama",
+    "annee": 2008,
+    "note": 9.2,
+    "statut": "Vue"
+  },
+  {
+    "titre": "Better Call Saul",
+    "genre": "Drama",
+    "annee": 2015,
+    "note": 8.9,
+    "statut": "Vue"
+  },
+  {
+    "titre": "Game of Thrones",
+    "genre": "Fantasy",
+    "annee": 2011,
+    "note": 8.9,
+    "statut": "Vue"
+  },
+  {
+    "titre": "Chernobyl",
+    "genre": "Drama",
+    "annee": 2019,
+    "note": 9.3,
+    "statut": "Vue"
+  },
+  {
+    "titre": "The Wire",
+    "genre": "Crime",
+    "annee": 2002,
+    "note": 9.3,
+    "statut": "À voir"
+  },
+  {
+    "titre": "The Sopranos",
+    "genre": "Crime",
+    "annee": 1999,
+    "note": 9.2,
+    "statut": "À voir"
+  },
+  {
+    "titre": "Band of Brothers",
+    "genre": "War",
+    "annee": 2001,
+    "note": 9.4,
+    "statut": "Vue"
+  },
+  {
+    "titre": "Severance",
+    "genre": "Science-Fiction",
+    "annee": 2022,
+    "note": 8.6,
+    "statut": "En cours"
+  },
+  {
+    "titre": "Dark",
+    "genre": "Science-Fiction",
+    "annee": 2017,
+    "note": 8.7,
+    "statut": "Vue"
+  },
+  {
+    "titre": "Stranger Things",
+    "genre": "Science-Fiction",
+    "annee": 2016,
+    "note": 8.6,
+    "statut": "Vue"
+  },
+  {
+    "titre": "True Detective",
+    "genre": "Crime",
+    "annee": 2014,
+    "note": 8.9,
+    "statut": "Vue"
+  },
+  {
+    "titre": "Fargo",
+    "genre": "Crime",
+    "annee": 2014,
+    "note": 8.9,
+    "statut": "À voir"
+  },
+  {
+    "titre": "Succession",
+    "genre": "Drama",
+    "annee": 2018,
+    "note": 8.8,
+    "statut": "Vue"
+  },
+  {
+    "titre": "The Last of Us",
+    "genre": "Drama",
+    "annee": 2023,
+    "note": 8.7,
+    "statut": "Vue"
+  },
+  {
+    "titre": "Mr. Robot",
+    "genre": "Thriller",
+    "annee": 2015,
+    "note": 8.5,
+    "statut": "Vue"
+  },
+  {
+    "titre": "Black Mirror",
+    "genre": "Science-Fiction",
+    "annee": 2011,
+    "note": 8.7,
+    "statut": "En cours"
+  },
+  {
+    "titre": "Sherlock",
+    "genre": "Mystery",
+    "annee": 2010,
+    "note": 9.0,
+    "statut": "Vue"
+  },
+  {
+    "titre": "Peaky Blinders",
+    "genre": "Crime",
+    "annee": 2013,
+    "note": 8.8,
+    "statut": "Vue"
+  },
+  {
+    "titre": "Narcos",
+    "genre": "Crime",
+    "annee": 2015,
+    "note": 8.8,
+    "statut": "Vue"
+  },
+  {
+    "titre": "Money Heist",
+    "genre": "Crime",
+    "annee": 2017,
+    "note": 8.2,
+    "statut": "Vue"
+  },
+  {
+    "titre": "Squid Game",
+    "genre": "Thriller",
+    "annee": 2021,
+    "note": 8.0,
+    "statut": "Vue"
+  },
+  {
+    "titre": "Attack on Titan",
+    "genre": "Anime",
+    "annee": 2013,
+    "note": 9.1,
+    "statut": "Vue"
+  },
+  {
+    "titre": "Death Note",
+    "genre": "Anime",
+    "annee": 2006,
+    "note": 8.9,
+    "statut": "Vue"
+  },
+  {
+    "titre": "Fullmetal Alchemist: Brotherhood",
+    "genre": "Anime",
+    "annee": 2009,
+    "note": 9.1,
+    "statut": "Vue"
+  },
+  {
+    "titre": "Arcane",
+    "genre": "Animation",
+    "annee": 2021,
+    "note": 9.0,
+    "statut": "Vue"
+  },
+  {
+    "titre": "The Boys",
+    "genre": "Action",
+    "annee": 2019,
+    "note": 8.7,
+    "statut": "En cours"
+  },
+  {
+    "titre": "Invincible",
+    "genre": "Animation",
+    "annee": 2021,
+    "note": 8.7,
+    "statut": "En cours"
+  },
+  {
+    "titre": "The Mandalorian",
+    "genre": "Science-Fiction",
+    "annee": 2019,
+    "note": 8.6,
+    "statut": "Vue"
+  },
+  {
+    "titre": "Andor",
+    "genre": "Science-Fiction",
+    "annee": 2022,
+    "note": 8.4,
+    "statut": "Vue"
+  },
+  {
+    "titre": "Westworld",
+    "genre": "Science-Fiction",
+    "annee": 2016,
+    "note": 8.5,
+    "statut": "Vue"
+  },
+  {
+    "titre": "The Expanse",
+    "genre": "Science-Fiction",
+    "annee": 2015,
+    "note": 8.5,
+    "statut": "À voir"
+  },
+  {
+    "titre": "Foundation",
+    "genre": "Science-Fiction",
+    "annee": 2021,
+    "note": 7.6,
+    "statut": "En cours"
+  },
+  {
+    "titre": "Silo",
+    "genre": "Science-Fiction",
+    "annee": 2023,
+    "note": 8.1,
+    "statut": "En cours"
+  },
+  {
+    "titre": "3 Body Problem",
+    "genre": "Science-Fiction",
+    "annee": 2024,
+    "note": 7.5,
+    "statut": "Vue"
+  },
+  {
+    "titre": "Fallout",
+    "genre": "Science-Fiction",
+    "annee": 2024,
+    "note": 8.3,
+    "statut": "Vue"
+  },
+  {
+    "titre": "Shogun",
+    "genre": "Drama",
+    "annee": 2024,
+    "note": 8.7,
+    "statut": "Vue"
+  },
+  {
+    "titre": "The Bear",
+    "genre": "Drama",
+    "annee": 2022,
+    "note": 8.6,
+    "statut": "En cours"
+  },
+  {
+    "titre": "Ted Lasso",
+    "genre": "Comedy",
+    "annee": 2020,
+    "note": 8.8,
+    "statut": "Vue"
+  },
+  {
+    "titre": "The Office",
+    "genre": "Comedy",
+    "annee": 2005,
+    "note": 9.0,
+    "statut": "Vue"
+  },
+  {
+    "titre": "Friends",
+    "genre": "Comedy",
+    "annee": 1994,
+    "note": 8.9,
+    "statut": "Vue"
+  },
+  {
+    "titre": "Brooklyn Nine-Nine",
+    "genre": "Comedy",
+    "annee": 2013,
+    "note": 8.4,
+    "statut": "Vue"
+  },
+  {
+    "titre": "Parks and Recreation",
+    "genre": "Comedy",
+    "annee": 2009,
+    "note": 8.6,
+    "statut": "À voir"
+  },
+  {
+    "titre": "Modern Family",
+    "genre": "Comedy",
+    "annee": 2009,
+    "note": 8.5,
+    "statut": "Vue"
+  },
+  {
+    "titre": "The Big Bang Theory",
+    "genre": "Comedy",
+    "annee": 2007,
+    "note": 8.1,
+    "statut": "Vue"
+  },
+  {
+    "titre": "How I Met Your Mother",
+    "genre": "Comedy",
+    "annee": 2005,
+    "note": 8.3,
+    "statut": "Vue"
+  },
+  {
+    "titre": "Rick and Morty",
+    "genre": "Animation",
+    "annee": 2013,
+    "note": 9.1,
+    "statut": "En cours"
+  },
+  {
+    "titre": "BoJack Horseman",
+    "genre": "Animation",
+    "annee": 2014,
+    "note": 8.8,
+    "statut": "Vue"
+  },
+  {
+    "titre": "Avatar: The Last Airbender",
+    "genre": "Animation",
+    "annee": 2005,
+    "note": 9.3,
+    "statut": "Vue"
+  },
+  {
+    "titre": "Vinland Saga",
+    "genre": "Anime",
+    "annee": 2019,
+    "note": 8.8,
+    "statut": "Vue"
+  },
+  {
+    "titre": "Demon Slayer",
+    "genre": "Anime",
+    "annee": 2019,
+    "note": 8.6,
+    "statut": "En cours"
+  },
+  {
+    "titre": "Jujutsu Kaisen",
+    "genre": "Anime",
+    "annee": 2020,
+    "note": 8.5,
+    "statut": "En cours"
+  },
+  {
+    "titre": "One Piece",
+    "genre": "Anime",
+    "annee": 1999,
+    "note": 9.0,
+    "statut": "En cours"
+  },
+  {
+    "titre": "Hunter x Hunter",
+    "genre": "Anime",
+    "annee": 2011,
+    "note": 9.0,
+    "statut": "Vue"
+  },
+  {
+    "titre": "Steins;Gate",
+    "genre": "Anime",
+    "annee": 2011,
+    "note": 8.8,
+    "statut": "Vue"
+  },
+  {
+    "titre": "Cowboy Bebop",
+    "genre": "Anime",
+    "annee": 1998,
+    "note": 8.9,
+    "statut": "À voir"
+  },
+  {
+    "titre": "Monster",
+    "genre": "Anime",
+    "annee": 2004,
+    "note": 8.7,
+    "statut": "À voir"
+  },
+  {
+    "titre": "The Crown",
+    "genre": "Drama",
+    "annee": 2016,
+    "note": 8.6,
+    "statut": "Vue"
+  },
+  {
+    "titre": "Downton Abbey",
+    "genre": "Drama",
+    "annee": 2010,
+    "note": 8.7,
+    "statut": "À voir"
+  },
+  {
+    "titre": "The Queen's Gambit",
+    "genre": "Drama",
+    "annee": 2020,
+    "note": 8.5,
+    "statut": "Vue"
+  },
+  {
+    "titre": "House of the Dragon",
+    "genre": "Fantasy",
+    "annee": 2022,
+    "note": 8.4,
+    "statut": "En cours"
+  },
+  {
+    "titre": "The Witcher",
+    "genre": "Fantasy",
+    "annee": 2019,
+    "note": 8.0,
+    "statut": "En cours"
+  },
+  {
+    "titre": "Vikings",
+    "genre": "Drama",
+    "annee": 2013,
+    "note": 8.5,
+    "statut": "Vue"
+  },
+  {
+    "titre": "The Last Kingdom",
+    "genre": "Drama",
+    "annee": 2015,
+    "note": 8.5,
+    "statut": "Vue"
+  },
+  {
+    "titre": "Rome",
+    "genre": "Drama",
+    "annee": 2005,
+    "note": 8.7,
+    "statut": "À voir"
+  },
+  {
+    "titre": "Spartacus",
+    "genre": "Action",
+    "annee": 2010,
+    "note": 8.5,
+    "statut": "Vue"
+  },
+  {
+    "titre": "Black Sails",
+    "genre": "Adventure",
+    "annee": 2014,
+    "note": 8.2,
+    "statut": "À voir"
+  },
+  {
+    "titre": "Mindhunter",
+    "genre": "Crime",
+    "annee": 2017,
+    "note": 8.6,
+    "statut": "Vue"
+  },
+  {
+    "titre": "Ozark",
+    "genre": "Crime",
+    "annee": 2017,
+    "note": 8.5,
+    "statut": "Vue"
+  },
+  {
+    "titre": "Hannibal",
+    "genre": "Thriller",
+    "annee": 2013,
+    "note": 8.5,
+    "statut": "Vue"
+  },
+  {
+    "titre": "Dexter",
+    "genre": "Crime",
+    "annee": 2006,
+    "note": 8.6,
+    "statut": "Vue"
+  },
+  {
+    "titre": "Prison Break",
+    "genre": "Action",
+    "annee": 2005,
+    "note": 8.3,
+    "statut": "Vue"
+  },
+  {
+    "titre": "Lost",
+    "genre": "Adventure",
+    "annee": 2004,
+    "note": 8.3,
+    "statut": "Vue"
+  },
+  {
+    "titre": "24",
+    "genre": "Action",
+    "annee": 2001,
+    "note": 8.4,
+    "statut": "À voir"
+  },
+  {
+    "titre": "Homeland",
+    "genre": "Thriller",
+    "annee": 2011,
+    "note": 8.3,
+    "statut": "Vue"
+  },
+  {
+    "titre": "The Americans",
+    "genre": "Drama",
+    "annee": 2013,
+    "note": 8.4,
+    "statut": "À voir"
+  },
+  {
+    "titre": "House",
+    "genre": "Drama",
+    "annee": 2004,
+    "note": 8.7,
+    "statut": "Vue"
+  },
+  {
+    "titre": "Grey's Anatomy",
+    "genre": "Drama",
+    "annee": 2005,
+    "note": 7.6,
+    "statut": "En cours"
+  },
+  {
+    "titre": "The Good Doctor",
+    "genre": "Drama",
+    "annee": 2017,
+    "note": 8.0,
+    "statut": "Vue"
+  },
+  {
+    "titre": "Suits",
+    "genre": "Drama",
+    "annee": 2011,
+    "note": 8.4,
+    "statut": "Vue"
+  },
+  {
+    "titre": "Mad Men",
+    "genre": "Drama",
+    "annee": 2007,
+    "note": 8.7,
+    "statut": "À voir"
+  },
+  {
+    "titre": "Boardwalk Empire",
+    "genre": "Crime",
+    "annee": 2010,
+    "note": 8.6,
+    "statut": "À voir"
+  },
+  {
+    "titre": "Sons of Anarchy",
+    "genre": "Crime",
+    "annee": 2008,
+    "note": 8.6,
+    "statut": "Vue"
+  },
+  {
+    "titre": "Yellowstone",
+    "genre": "Drama",
+    "annee": 2018,
+    "note": 8.7,
+    "statut": "En cours"
+  },
+  {
+    "titre": "1883",
+    "genre": "Drama",
+    "annee": 2021,
+    "note": 8.7,
+    "statut": "Vue"
+  },
+  {
+    "titre": "1923",
+    "genre": "Drama",
+    "annee": 2022,
+    "note": 8.3,
+    "statut": "En cours"
+  },
+  {
+    "titre": "The White Lotus",
+    "genre": "Drama",
+    "annee": 2021,
+    "note": 8.0,
+    "statut": "En cours"
+  },
+  {
+    "titre": "Euphoria",
+    "genre": "Drama",
+    "annee": 2019,
+    "note": 8.3,
+    "statut": "En cours"
+  },
+  {
+    "titre": "Fleabag",
+    "genre": "Comedy",
+    "annee": 2016,
+    "note": 8.7,
+    "statut": "Vue"
+  },
+  {
+    "titre": "Atlanta",
+    "genre": "Comedy",
+    "annee": 2016,
+    "note": 8.6,
+    "statut": "À voir"
+  },
+  {
+    "titre": "Barry",
+    "genre": "Comedy",
+    "annee": 2018,
+    "note": 8.3,
+    "statut": "Vue"
+  },
+  {
+    "titre": "Silicon Valley",
+    "genre": "Comedy",
+    "annee": 2014,
+    "note": 8.5,
+    "statut": "Vue"
+  },
+  {
+    "titre": "The IT Crowd",
+    "genre": "Comedy",
+    "annee": 2006,
+    "note": 8.5,
+    "statut": "Vue"
+  },
+  {
+    "titre": "Seinfeld",
+    "genre": "Comedy",
+    "annee": 1989,
+    "note": 8.9,
+    "statut": "À voir"
+  },
+  {
+    "titre": "Curb Your Enthusiasm",
+    "genre": "Comedy",
+    "annee": 2000,
+    "note": 8.8,
+    "statut": "À voir"
+  },
+  {
+    "titre": "Arrested Development",
+    "genre": "Comedy",
+    "annee": 2003,
+    "note": 8.7,
+    "statut": "À voir"
+  },
+  {
+    "titre": "Community",
+    "genre": "Comedy",
+    "annee": 2009,
+    "note": 8.5,
+    "statut": "Vue"
+  },
+  {
+    "titre": "Schitt's Creek",
+    "genre": "Comedy",
+    "annee": 2015,
+    "note": 8.5,
+    "statut": "Vue"
+  },
+  {
+    "titre": "Lupin",
+    "genre": "Crime",
+    "annee": 2021,
+    "note": 7.5,
+    "statut": "Vue"
+  },
+  {
+    "titre": "Call My Agent!",
+    "genre": "Comedy",
+    "annee": 2015,
+    "note": 8.3,
+    "statut": "À voir"
+  },
+  {
+    "titre": "The Bureau",
+    "genre": "Thriller",
+    "annee": 2015,
+    "note": 8.7,
+    "statut": "À voir"
+  },
+  {
+    "titre": "Les Revenants",
+    "genre": "Drama",
+    "annee": 2012,
+    "note": 8.1,
+    "statut": "À voir"
+  },
+  {
+    "titre": "Borgen",
+    "genre": "Drama",
+    "annee": 2010,
+    "note": 8.5,
+    "statut": "À voir"
+  },
+  {
+    "titre": "The Bridge",
+    "genre": "Crime",
+    "annee": 2011,
+    "note": 8.6,
+    "statut": "À voir"
+  },
+  {
+    "titre": "Babylon Berlin",
+    "genre": "Crime",
+    "annee": 2017,
+    "note": 8.4,
+    "statut": "À voir"
+  },
+  {
+    "titre": "How to Sell Drugs Online (Fast)",
+    "genre": "Comedy",
+    "annee": 2019,
+    "note": 7.8,
+    "statut": "Vue"
+  },
+  {
+    "titre": "Gomorrah",
+    "genre": "Crime",
+    "annee": 2014,
+    "note": 8.6,
+    "statut": "À voir"
+  },
+  {
+    "titre": "Suburra: Blood on Rome",
+    "genre": "Crime",
+    "annee": 2017,
+    "note": 7.9,
+    "statut": "À voir"
+  },
+  {
+    "titre": "Elite",
+    "genre": "Drama",
+    "annee": 2018,
+    "note": 7.2,
+    "statut": "Vue"
+  },
+  {
+    "titre": "Vis a Vis",
+    "genre": "Thriller",
+    "annee": 2015,
+    "note": 8.2,
+    "statut": "À voir"
+  },
+  {
+    "titre": "The Ministry of Time",
+    "genre": "Science-Fiction",
+    "annee": 2015,
+    "note": 8.2,
+    "statut": "À voir"
+  },
+  {
+    "titre": "Crash Landing on You",
+    "genre": "Romance",
+    "annee": 2019,
+    "note": 8.7,
+    "statut": "Vue"
+  },
+  {
+    "titre": "Kingdom",
+    "genre": "Horror",
+    "annee": 2019,
+    "note": 8.3,
+    "statut": "Vue"
+  },
+  {
+    "titre": "All of Us Are Dead",
+    "genre": "Horror",
+    "annee": 2022,
+    "note": 7.5,
+    "statut": "Vue"
+  },
+  {
+    "titre": "Alice in Borderland",
+    "genre": "Thriller",
+    "annee": 2020,
+    "note": 7.7,
+    "statut": "Vue"
+  },
+  {
+    "titre": "Sweet Home",
+    "genre": "Horror",
+    "annee": 2020,
+    "note": 7.3,
+    "statut": "En cours"
+  },
+  {
+    "titre": "The Glory",
+    "genre": "Drama",
+    "annee": 2022,
+    "note": 8.1,
+    "statut": "Vue"
+  },
+  {
+    "titre": "My Name",
+    "genre": "Action",
+    "annee": 2021,
+    "note": 7.8,
+    "statut": "Vue"
+  },
+  {
+    "titre": "Extraordinary Attorney Woo",
+    "genre": "Drama",
+    "annee": 2022,
+    "note": 8.6,
+    "statut": "Vue"
+  },
+  {
+    "titre": "Signal",
+    "genre": "Crime",
+    "annee": 2016,
+    "note": 8.5,
+    "statut": "À voir"
+  },
+  {
+    "titre": "Vincenzo",
+    "genre": "Crime",
+    "annee": 2021,
+    "note": 8.4,
+    "statut": "Vue"
+  },
+  {
+    "titre": "Sacred Games",
+    "genre": "Crime",
+    "annee": 2018,
+    "note": 8.5,
+    "statut": "Vue"
+  },
+  {
+    "titre": "Delhi Crime",
+    "genre": "Crime",
+    "annee": 2019,
+    "note": 8.5,
+    "statut": "À voir"
+  },
+  {
+    "titre": "The Family Man",
+    "genre": "Action",
+    "annee": 2019,
+    "note": 8.7,
+    "statut": "À voir"
+  },
+  {
+    "titre": "Mirzapur",
+    "genre": "Crime",
+    "annee": 2018,
+    "note": 8.4,
+    "statut": "À voir"
+  },
+  {
+    "titre": "Panchayat",
+    "genre": "Comedy",
+    "annee": 2020,
+    "note": 9.0,
+    "statut": "À voir"
+  },
+  {
+    "titre": "3%",
+    "genre": "Science-Fiction",
+    "annee": 2016,
+    "note": 7.3,
+    "statut": "Vue"
+  },
+  {
+    "titre": "Sintonia",
+    "genre": "Drama",
+    "annee": 2019,
+    "note": 6.7,
+    "statut": "À voir"
+  },
+  {
+    "titre": "El Marginal",
+    "genre": "Crime",
+    "annee": 2016,
+    "note": 8.2,
+    "statut": "À voir"
+  },
+  {
+    "titre": "The Eternaut",
+    "genre": "Science-Fiction",
+    "annee": 2025,
+    "note": 8.0,
+    "statut": "À voir"
+  },
+  {
+    "titre": "Ezel",
+    "genre": "Drama",
+    "annee": 2009,
+    "note": 8.6,
+    "statut": "À voir"
+  },
+  {
+    "titre": "Resurrection: Ertugrul",
+    "genre": "Adventure",
+    "annee": 2014,
+    "note": 7.9,
+    "statut": "À voir"
+  },
+  {
+    "titre": "Ethos",
+    "genre": "Drama",
+    "annee": 2020,
+    "note": 8.5,
+    "statut": "À voir"
+  },
+  {
+    "titre": "Paranormal",
+    "genre": "Horror",
+    "annee": 2020,
+    "note": 8.0,
+    "statut": "Vue"
+  },
+  {
+    "titre": "Jinn",
+    "genre": "Fantasy",
+    "annee": 2019,
+    "note": 3.6,
+    "statut": "À voir"
+  },
+  {
+    "titre": "AlRawabi School for Girls",
+    "genre": "Drama",
+    "annee": 2021,
+    "note": 7.4,
+    "statut": "Vue"
+  },
+  {
+    "titre": "Doctor Who",
+    "genre": "Science-Fiction",
+    "annee": 2005,
+    "note": 8.6,
+    "statut": "En cours"
+  },
+  {
+    "titre": "Blackadder",
+    "genre": "Comedy",
+    "annee": 1983,
+    "note": 8.6,
+    "statut": "À voir"
+  },
+  {
+    "titre": "Luther",
+    "genre": "Crime",
+    "annee": 2010,
+    "note": 8.4,
+    "statut": "Vue"
+  },
+  {
+    "titre": "Broadchurch",
+    "genre": "Crime",
+    "annee": 2013,
+    "note": 8.4,
+    "statut": "Vue"
+  },
+  {
+    "titre": "Line of Duty",
+    "genre": "Crime",
+    "annee": 2012,
+    "note": 8.7,
+    "statut": "À voir"
+  },
+  {
+    "titre": "Slow Horses",
+    "genre": "Thriller",
+    "annee": 2022,
+    "note": 8.2,
+    "statut": "En cours"
+  },
+  {
+    "titre": "The Night Manager",
+    "genre": "Thriller",
+    "annee": 2016,
+    "note": 8.0,
+    "statut": "Vue"
+  },
+  {
+    "titre": "Bodyguard",
+    "genre": "Thriller",
+    "annee": 2018,
+    "note": 8.0,
+    "statut": "Vue"
+  },
+  {
+    "titre": "Killing Eve",
+    "genre": "Thriller",
+    "annee": 2018,
+    "note": 8.1,
+    "statut": "Vue"
+  },
+  {
+    "titre": "The Haunting of Hill House",
+    "genre": "Horror",
+    "annee": 2018,
+    "note": 8.5,
+    "statut": "Vue"
+  },
+  {
+    "titre": "Midnight Mass",
+    "genre": "Horror",
+    "annee": 2021,
+    "note": 7.7,
+    "statut": "Vue"
+  },
+  {
+    "titre": "From",
+    "genre": "Horror",
+    "annee": 2022,
+    "note": 7.8,
+    "statut": "En cours"
+  },
+  {
+    "titre": "The Penguin",
+    "genre": "Crime",
+    "annee": 2024,
+    "note": 8.6,
+    "statut": "Vue"
+  },
+  {
+    "titre": "Dune: Prophecy",
+    "genre": "Science-Fiction",
+    "annee": 2024,
+    "note": 7.3,
+    "statut": "En cours"
+  },
+  {
+    "titre": "Wednesday",
+    "genre": "Fantasy",
+    "annee": 2022,
+    "note": 8.0,
+    "statut": "Vue"
+  }
+]
